@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@android:color/white"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Progress -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <ProgressBar
+                android:id="@+id/progress"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="6dp"
+                android:progress="33"
+                android:max="100"
+                android:progressTint="@color/brand_purple"
+                android:backgroundTint="@color/progress_bg" />
+
+            <TextView
+                android:id="@+id/tvStep"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="end"
+                android:layout_marginTop="8dp"
+                android:text="@string/profile_step_1_3"
+                android:textColor="@color/text_secondary"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/profile_title"
+            android:textColor="@color/text_primary"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/profile_subtitle"
+            android:textColor="@color/text_secondary"
+            android:textSize="13sp" />
+
+        <!-- Zone Photo Moderne (Silhouette + Badge Plus) -->
+        <FrameLayout
+            android:id="@+id/containerPhoto"
+            android:layout_width="140dp"
+            android:layout_height="140dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="16dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackgroundBorderless">
+
+            <!-- Bordure du cercle -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/circle_background_stroke" />
+
+            <!-- Icône Utilisateur (Silhouette) au centre -->
+            <ImageView
+                android:id="@+id/imgPhoto"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_margin="4dp"
+                android:padding="25dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_user"
+                app:tint="#E9E7E7"
+                android:clipToOutline="true"
+                android:background="@drawable/circle_background"
+                android:contentDescription="@string/profile_picture" />
+
+            <!-- Badge Plus moderne en bas à droite -->
+            <LinearLayout
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_gravity="bottom|end"
+                android:layout_margin="2dp"
+                android:background="@drawable/gradient_button_round"
+                android:gravity="center"
+                android:elevation="6dp">
+
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/ic_add_profile"
+                    app:tint="#F4F4F4"
+                    android:contentDescription="@string/cd_add_photo" />
+            </LinearLayout>
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/tvAddPhoto"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="16dp"
+            android:text="@string/profile_add_photo"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp" />
+
+        <!-- Pseudo -->
+        <TextView
+            android:id="@+id/lblPseudo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/profile_label_pseudo_required"
+            android:textColor="@color/brand_purple"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etPseudo"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="@string/profile_hint_pseudo"
+            android:background="@android:drawable/editbox_background"
+            android:padding="12dp"
+            android:maxLength="10"
+            android:inputType="textPersonName"
+            android:autofillHints="username"
+            android:textColor="@color/text_primary" />
+
+        <TextView
+            android:id="@+id/tvPseudoHelp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/profile_pseudo_help"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Gender -->
+        <TextView
+            android:id="@+id/lblGender"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/profile_label_gender_required"
+            android:textColor="@color/brand_purple"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/rgGender"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp">
+
+            <RadioButton
+                android:id="@+id/rbFemme"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="@string/gender_female"
+                android:padding="12dp" />
+
+            <RadioButton
+                android:id="@+id/rbHomme"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="@string/gender_male"
+                android:padding="12dp" />
+
+            <RadioButton
+                android:id="@+id/rbAutre"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="@string/gender_other"
+                android:padding="12dp" />
+        </RadioGroup>
+
+        <!-- Description -->
+        <TextView
+            android:id="@+id/lblDesc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/profile_label_description_optional"
+            android:textColor="@color/brand_purple"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etDesc"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:background="@android:drawable/editbox_background"
+            android:hint="@string/profile_hint_description"
+            android:padding="12dp"
+            android:inputType="textMultiLine"
+            android:gravity="top"
+            android:maxLength="200"
+            android:autofillHints="postalAddress"
+            android:textColor="@color/text_primary" />
+
+        <TextView
+            android:id="@+id/tvCount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/profile_desc_counter_default"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp"
+            android:gravity="end"
+            android:layout_marginTop="4dp" />
+
+        <!-- Continue -->
+        <Button
+            android:id="@+id/btnContinue"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginTop="18dp"
+            android:text="@string/profile_continue"
+            android:textAllCaps="false"
+            android:textStyle="bold"
+            android:textColor="@android:color/white"
+            android:background="@drawable/gradient_button_round"
+            app:backgroundTint="@null"/>
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="18dp" />
+    </LinearLayout>
+</ScrollView>

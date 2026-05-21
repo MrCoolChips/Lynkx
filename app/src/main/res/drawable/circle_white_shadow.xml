@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Ombre légère -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#1A000000" />
+            <padding android:bottom="1dp" android:left="1dp" android:right="1dp" android:top="1dp" />
+        </shape>
+    </item>
+    <!-- Fond blanc -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#E9E7E7" />
+        </shape>
+    </item>
+</layer-list>

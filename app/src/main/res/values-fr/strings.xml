@@ -1,0 +1,419 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- App -->
+    <string name="app_name">MatchMe</string>
+    <string name="logo">Logo</string>
+
+    <!-- Main / Splash -->
+    <string name="slogan">Parce que votre intuition visuelle est la meilleure des présentations.</string>
+    <string name="btn_create">Créer un compte</string>
+    <string name="login_text">Se connecter</string>
+
+    <!-- Login -->
+    <string name="cd_btn_back">Retour</string>
+    <string name="title_login">Connexion</string>
+    <string name="subtitle_login">Heureux de vous revoir !</string>
+    <string name="label_email">Email</string>
+    <string name="hint_email">Entrez votre email</string>
+    <string name="label_password">Mot de passe</string>
+    <string name="hint_password">Entrez votre mot de passe</string>
+    <string name="cd_toggle_password">Afficher/Masquer mot de passe</string>
+    <string name="btn_forgot_password">Mot de passe oublié ?</string>
+    <string name="btn_login">Se connecter</string>
+    <string name="txt_or">ou</string>
+    <string name="btn_google_login">Continuer avec Google</string>
+    <string name="txt_no_account">Pas encore de compte ?</string>
+    <string name="btn_go_signup">Inscrivez-vous</string>
+    <string name="error_email_required_title">Email requis</string>
+    <string name="error_email_required_message">Veuillez entrer votre email.</string>
+    <string name="flash_email_sent_title">Email envoyé</string>
+    <string name="flash_email_sent_message">Si cet email existe, un message a été envoyé.</string>
+    <string name="error_no_account_for_email">Aucun compte trouvé avec cet email.</string>
+    <string name="error_server_unreachable">Impossible de contacter le serveur.</string>
+    <string name="error_incomplete_fields_title">Champs incomplets</string>
+    <string name="error_incomplete_fields_message">Merci de saisir votre email et votre mot de passe.</string>
+    <string name="flash_login_success_title">Connexion réussie</string>
+    <string name="flash_login_success_message">Bienvenue %1$s</string>
+    <string name="error_login_wrong_credentials">Email ou mot de passe incorrect.</string>
+    <string name="error_network_title">Connexion impossible</string>
+    <string name="error_network_message">Erreur réseau.</string>
+
+    <!-- Google Sign-In errors -->
+    <string name="error_google_play_services">Google Play Services n\'est pas à jour. Veuillez le mettre à jour et réessayer.</string>
+    <string name="error_google_network">Connexion impossible. Vérifiez votre réseau et réessayez.</string>
+    <string name="error_google_config">Configuration Google incorrecte. Contactez le support.</string>
+    <string name="error_google_signin_generic">La connexion avec Google a échoué. Veuillez réessayer.</string>
+
+    <!-- Signup -->
+    <string name="title_inscription">Inscription</string>
+    <string name="subtitle_signup">Créez votre compte pour commencer</string>
+    <string name="btn_google_signup">Continuer avec Google</string>
+    <string name="label_birthday">Date de naissance *</string>
+    <string name="tv_birthday_default">Sélectionner une date</string>
+    <string name="txt_already_account">Déjà un compte ?</string>
+    <string name="btn_go_login">Connectez-vous</string>
+    <string name="btn_google">S\'inscrire avec Google</string>
+    <string name="or_continue">Ou continuer avec</string>
+    <string name="label_confirm_password">Confirmer le mot de passe</string>
+    <string name="terms_check">J\'accepte les conditions d\'utilisation et la politique de confidentialité</string>
+    <string name="btn_create_account">Créer mon compte</string>
+    <string name="error_google_title">Erreur Google</string>
+    <string name="error_google_no_account">Impossible de récupérer les informations du compte.</string>
+    <string name="error_empty_fields">Veuillez remplir tous les champs</string>
+    <string name="error_empty_fields_title">Champs vides</string>
+    <string name="error_empty_fields_message">Veuillez remplir tous les champs.</string>
+    <string name="error_invalid_email">Format d\'email invalide</string>
+    <string name="error_invalid_email_title">Email invalide</string>
+    <string name="error_invalid_email_message">L\'adresse email n\'est pas correcte.</string>
+    <string name="error_password_too_short_title">Mot de passe</string>
+    <string name="error_password_too_short_message">Le mot de passe doit contenir au moins 8 caractères.</string>
+    <string name="error_password_match">Les mots de passe ne correspondent pas</string>
+    <string name="error_password_mismatch_title">Confirmation</string>
+    <string name="error_password_mismatch_message">Les mots de passe ne sont pas identiques.</string>
+    <string name="error_birthday_required">Veuillez sélectionner votre date de naissance.</string>
+    <string name="error_age_minimum">Vous devez avoir au moins 18 ans pour vous inscrire.</string>
+    <string name="error_terms">Veuillez accepter les conditions d\'utilisation</string>
+    <string name="error_terms_title">Conditions</string>
+    <string name="error_terms_message">Veuillez accepter les conditions d\'utilisation.</string>
+    <string name="signup_success">Inscription réussie ! Bienvenue</string>
+    <string name="dialog_birthday_positive">Confirmer</string>
+    <string name="dialog_birthday_negative">Annuler</string>
+
+    <!-- Profile form -->
+    <string name="profile_step_1_3">Étape 1/3</string>
+    <string name="profile_title">Parlez-nous de vous</string>
+    <string name="profile_subtitle">Ces informations aideront les autres à vous connaître</string>
+    <string name="cd_profile_photo">Photo de profil</string>
+    <string name="cd_add_photo">Ajouter une photo</string>
+    <string name="profile_add_photo">Ajoutez votre photo</string>
+    <string name="profile_label_pseudo_required">Pseudo *</string>
+    <string name="profile_hint_pseudo">jeandupont</string>
+    <string name="profile_pseudo_help">C\'est ainsi que les autres vous verront</string>
+    <string name="profile_label_birthday_required">Date de naissance *</string>
+    <string name="profile_hint_birthday">jj/mm/aaaa</string>
+    <string name="profile_label_gender_required">Genre *</string>
+    <string name="gender_female">Femme</string>
+    <string name="gender_male">Homme</string>
+    <string name="gender_other">Autre</string>
+    <string name="profile_label_description_optional">Description (optionnel)</string>
+    <string name="profile_hint_description">Parlez un peu de vous, de vos passions, de ce que vous recherchez…</string>
+    <string name="profile_desc_counter_default">0/200 caractères</string>
+    <string name="profile_continue">Continuer →</string>
+    <string name="previous">Retour</string>
+    <string name="back_desc">Retour</string>
+
+    <!-- Edit profile -->
+    <string name="edit_information">Modifier mes informations</string>
+    <string name="profile_picture">Photo de profil</string>
+    <string name="cd_change_photo">Changer la photo</string>
+    <string name="label_pseudo">Pseudo</string>
+    <string name="hint_pseudo">Ton pseudo</string>
+    <string name="label_gender">Genre</string>
+    <string name="label_description">Description</string>
+    <string name="hint_description">Parle-nous de toi…</string>
+    <string name="btn_save_changes">Enregistrer les modifications</string>
+    <string name="dialog_quit_profil_title">Quitter ?</string>
+    <string name="dialog_quit_profil_message">Voulez-vous vraiment interrompre la configuration de votre profil ?</string>
+    <string name="loading_saving_info">Enregistrement de vos informations…</string>
+    <string name="loading_saving_profile">Enregistrement de votre profil…</string>
+    <string name="flash_done_title">Terminé</string>
+    <string name="flash_profil_updated">Votre profil a été mis à jour.</string>
+    <string name="flash_profil_updated_title">Profil mis à jour</string>
+    <string name="flash_profil_updated_message">Vos modifications ont été enregistrées.</string>
+    <string name="error_pseudo_required_title">Champ requis</string>
+    <string name="error_pseudo_required_message">Veuillez entrer un pseudo.</string>
+    <string name="error_gender_required_title">Genre requis</string>
+    <string name="error_gender_required_message">Veuillez sélectionner votre genre.</string>
+    <string name="error_desc_too_long_title">Description</string>
+    <string name="error_desc_too_long_message">Votre texte est trop long (max 200 caractères).</string>
+    <string name="dialog_unsaved_title">Quitter sans enregistrer ?</string>
+    <string name="dialog_unsaved_message">Vous avez des modifications en cours. Voulez-vous vraiment les annuler ?</string>
+    <string name="error_update_title">Erreur</string>
+    <string name="error_update_message">Une erreur est survenue lors de la mise à jour.</string>
+
+    <!-- Home -->
+    <string name="txt_default_username">Mon Profil</string>
+    <string name="txt_loading">Chargement…</string>
+    <string name="title_your_matches">Vos Matchs</string>
+    <string name="txt_match_count_default">0 profils compatibles</string>
+    <string name="txt_match_count_n">%1$d profils compatibles</string>
+    <string name="empty_home">Il n\'y a rien pour le moment</string>
+    <string name="dialog_quit_title">Quitter</string>
+    <string name="dialog_quit_message">Voulez-vous vraiment fermer l\'application ?</string>
+    <string name="dialog_profile_required_title">Profil requis</string>
+    <string name="dialog_profile_required_message">Vous devez d\'abord définir votre profil avant de lancer une recherche.</string>
+    <string name="flash_request_sent_title">Demande envoyée</string>
+    <string name="flash_request_sent_message">Votre demande a été transmise à %1$s</string>
+
+    <!-- Success screen -->
+    <string name="title_welcome">Bienvenue dans l\'aventure !</string>
+    <string name="subtitle_success">Place à ton univers ! Image par image, révèle-toi pour trouver la perle rare.</string>
+    <string name="btn_lets_go">C\'est parti</string>
+    <string name="cd_next_btn">Suivant</string>
+
+    <!-- Settings -->
+    <string name="title_settings">Paramètres</string>
+    <string name="section_general_settings">Paramètres généraux</string>
+    <string name="row_edit_infos_label">Modifier mes informations</string>
+    <string name="row_redo_survey_label">Refaire le questionnaire de profil</string>
+    <string name="row_edit_mdp_label">Modifier mot de passe</string>
+    <string name="row_blocked_contacts_label">Contacts bloqués</string>
+    <string name="section_account">Compte</string>
+    <string name="btn_delete_account_label">Supprimer mon compte</string>
+    <string name="row_logout_label">Se déconnecter</string>
+    <string name="dialog_logout_title">Déconnexion</string>
+    <string name="dialog_logout_message">Souhaitez-vous vraiment vous déconnecter ?</string>
+    <string name="hint_delete_account_password">Saisissez votre mot de passe</string>
+    <string name="dialog_delete_account_title">Supprimer mon compte</string>
+    <string name="dialog_delete_account_message">Cette action est irréversible. Pour confirmer, veuillez saisir votre mot de passe :</string>
+    <string name="dialog_delete_account_positive">Supprimer définitivement</string>
+    <string name="dialog_delete_account_negative">Annuler</string>
+    <string name="error_password_empty_title">Erreur</string>
+    <string name="error_password_empty_message">Le mot de passe est obligatoire.</string>
+    <string name="flash_account_deleted_title">Compte supprimé</string>
+    <string name="flash_account_deleted_message">Vos données ont été effacées.</string>
+    <string name="error_delete_failed_title">Échec</string>
+    <string name="error_delete_failed_message">Mot de passe incorrect.</string>
+
+    <!-- Change password -->
+    <string name="title_change_password">Modifier mot de passe</string>
+    <string name="hint_old_password">Ancien mot de passe</string>
+    <string name="hint_new_password">Nouveau mot de passe</string>
+    <string name="hint_confirm_password">Confirmer le nouveau mot de passe</string>
+    <string name="btn_save_password">Enregistrer</string>
+    <string name="password_min">Minimum 8 caractères</string>
+
+    <!-- Notifications -->
+    <string name="title_notifications">Notifications</string>
+    <string name="empty_notifications">Aucune notification</string>
+
+    <!-- Messaging -->
+    <string name="title_messaging">Messagerie</string>
+    <string name="empty_messaging_title">Aucune conversation</string>
+    <string name="empty_messaging_subtitle">Acceptez une demande de contact\npour démarrer une discussion.</string>
+    <string name="preview_sent_by_me_prefix">Vous : </string>
+    <string name="toast_contact_blocked">Contact bloqué.</string>
+    <string name="toast_block_contact_failed">Impossible de bloquer ce contact.</string>
+    <string name="menu_clear_local_history">Effacer l\'historique local</string>
+    <string name="menu_block_contact">Bloquer %1$s</string>
+    <string name="toast_history_cleared">Historique effacé.</string>
+
+    <!-- Conversation -->
+    <string name="hint_write_message">Écrivez un message…</string>
+    <string name="toast_error_prefix">Erreur : </string>
+    <string name="toast_user_blocked">%1$s a été bloqué.</string>
+    <string name="toast_block_failed">Impossible de bloquer cet utilisateur.</string>
+    <string name="toast_message_too_long">Message trop long (%1$d/200 car.).</string>
+    <string name="toast_session_expired">Session expirée. Reconnectez-vous.</string>
+    <string name="toast_session_expired_short">Session expirée.</string>
+    <string name="menu_delete_conversation">Supprimer la conversation</string>
+    <string name="menu_block_user">Bloquer %1$s</string>
+    <string name="dialog_delete_conv_title">Supprimer la conversation</string>
+    <string name="dialog_delete_conv_message">Voulez-vous effacer tout l\'historique local de cette conversation ?</string>
+    <string name="dialog_delete_conv_positive">Supprimer</string>
+    <string name="dialog_delete_conv_negative">Annuler</string>
+    <string name="dialog_block_title">Bloquer %1$s</string>
+    <string name="dialog_block_message">Voulez-vous bloquer %1$s ? Il ne pourra plus vous contacter.</string>
+    <string name="dialog_block_positive">Bloquer</string>
+    <string name="dialog_block_negative">Annuler</string>
+    <string name="dialog_delete_msg_title">Supprimer le message</string>
+    <string name="dialog_delete_msg_message">Voulez-vous supprimer ce message ?</string>
+    <string name="dialog_delete_msg_positive">Supprimer</string>
+    <string name="dialog_delete_msg_negative">Annuler</string>
+
+    <!-- Contacts -->
+    <string name="title_contacts">Mes contacts</string>
+    <string name="hint_search_contact">Rechercher un contact…</string>
+    <string name="empty_contacts">Il n\'y a rien pour le moment</string>
+    <string name="dialog_select_error_title">Sélection</string>
+    <string name="dialog_select_delete_error">Veuillez cocher au moins un contact à supprimer.</string>
+    <string name="dialog_select_block_error">Veuillez cocher au moins un contact à bloquer.</string>
+    <string name="dialog_delete_title">Supprimer</string>
+    <string name="dialog_delete_message">Voulez-vous retirer ce(s) %1$d contact(s) de votre liste ?</string>
+    <string name="dialog_block_contacts_title">Bloquer</string>
+    <string name="dialog_block_contacts_message">Voulez-vous bloquer ce(s) %1$d contact(s) ? Ils ne pourront plus vous contacter.</string>
+    <string name="loading_deleting">Suppression en cours…</string>
+    <string name="loading_blocking">Blocage en cours…</string>
+    <string name="flash_updated_title">Mis à jour</string>
+    <string name="flash_updated_message">La liste a été actualisée.</string>
+    <string name="flash_blocked_title">Bloqué</string>
+    <string name="flash_blocked_message">Les contacts ont été bloqués et retirés de votre liste.</string>
+    <string name="error_server_title">Erreur serveur</string>
+    <string name="error_server_generic">Erreur serveur.</string>
+    <string name="error_delete_contacts_message">Impossible de supprimer les contacts.</string>
+    <string name="error_block_contacts_message">Impossible de bloquer les contacts.</string>
+
+    <!-- Contact requests -->
+    <string name="title_contact_requests">Demandes de contact reçues</string>
+    <string name="cd_sent_requests_btn">Demandes envoyées</string>
+    <string name="empty_contact_requests">Aucune demande reçue pour le moment.</string>
+    <string name="btn_refuse_request">Refuser</string>
+    <string name="btn_accept_request">Accepter</string>
+    <string name="item_request_message_placeholder">Souhaite entrer en contact avec vous</string>
+
+    <!-- Sent requests -->
+    <string name="title_sent_requests">Demandes de contact envoyées</string>
+    <string name="empty_sent_requests">Vous n\'avez envoyé aucune demande de contact pour le moment.</string>
+    <string name="item_sent_status">Demande envoyée</string>
+    <string name="btn_cancel_request">Annuler la demande</string>
+
+    <!-- Blocked contacts -->
+    <string name="title_blocked_contacts">Contacts bloqués</string>
+    <string name="empty_blocked_contacts">Il n\'y a rien pour le moment</string>
+    <string name="unlock_user">Débloquer l\'utilisateur</string>
+    <string name="cd_unblock_user">Débloquer l\'utilisateur</string>
+
+    <!-- Profile / Define profile -->
+    <string name="title_define_profile">Définissez votre profil</string>
+    <string name="btn_previous">Précédent</string>
+    <string name="btn_skip_for_now">Passer</string>
+    <string name="title_profile_search">Recherche de profil</string>
+    <string name="txt_profil_info_loading">Infos du profil…</string>
+
+    <!-- History -->
+    <string name="title_search_history">Historique des recherches</string>
+    <string name="txt_search_count_default">0 recherche effectuée</string>
+    <string name="lbl_search">Recherche</string>
+
+    <!-- Conversation (blocked) -->
+    <string name="error_blocked_by_contact">Vous ne pouvez pas envoyer de messages à cette personne.</string>
+    <string name="hint_messaging_unavailable">Messagerie indisponible</string>
+
+    <!-- Birthday picker -->
+    <string name="title_birthday_picker">Date de naissance</string>
+
+    <!-- Sélecteur de langue -->
+    <string name="section_language">Langue</string>
+
+    <!-- Dialog common -->
+    <string name="btn_ok">D\'accord</string>
+    <string name="btn_close">Fermer</string>
+    <string name="btn_cancel">Annuler</string>
+    <string name="btn_confirm">Confirmer</string>
+    <string name="dialog_loading_title">Patientez…</string>
+
+    <!-- Item placeholders -->
+    <string name="item_contact_pseudo_placeholder">Pseudo</string>
+    <string name="item_blocked_pseudo_placeholder">Pseudo Utilisateur</string>
+    <string name="item_request_pseudo_placeholder">Pseudo</string>
+    <string name="item_sent_pseudo_placeholder">Pseudo</string>
+    <string name="item_match_pseudo_placeholder">Pseudo</string>
+
+    <!-- Match adapter -->
+    <string name="btn_send">Envoyer</string>
+    <string name="match_contact_title">Contacter %1$s</string>
+    <string name="match_hint_message">Rédigez votre message…</string>
+    <string name="match_or_choose">— ou choisissez un message —</string>
+    <string name="match_error_empty_message">Veuillez écrire un message.</string>
+
+    <!-- ContactRequestsActivity -->
+    <string name="toast_action_success">Action effectuée avec succès.</string>
+    <string name="toast_request_sent">Demande envoyée ! Elle apparaîtra dans la liste du contact.</string>
+    <string name="dialog_new_request_title">Nouvelle demande de contact</string>
+    <string name="hint_contact_id">ID du contact (ex : 232)</string>
+    <string name="hint_request_message">Votre message (max 200 car.)</string>
+    <string name="toast_enter_contact_id">Veuillez entrer l\'ID du contact.</string>
+    <string name="toast_enter_message">Veuillez entrer un message.</string>
+    <string name="toast_invalid_id">ID invalide.</string>
+
+    <!-- ContactRequestAdapter -->
+    <string name="placeholder_awaiting_response">En attente de réponse…</string>
+
+    <!-- ExtractionListe -->
+    <string name="error_extraction_volume_title">Volume important</string>
+    <string name="error_extraction_volume_message">Plus de 100 profils détectés, traitement long requis.</string>
+    <string name="loading_extraction">Extraction de la liste…</string>
+    <string name="error_extraction_empty_title">Liste vide</string>
+    <string name="error_extraction_empty_message">Aucun profil n\'a été trouvé.</string>
+    <string name="flash_extraction_title">Extraction réussie</string>
+    <string name="flash_extraction_message">Fichier sauvegardé avec %1$d profils.</string>
+    <string name="error_extraction_failed_title">Erreur technique</string>
+    <string name="error_extraction_failed_prefix">Impossible d\'extraire la liste : </string>
+
+    <!-- RechercheProfil questionnaire -->
+    <string name="dialog_quit_search_title">Quitter ?</string>
+    <string name="dialog_quit_search_message">Voulez-vous arrêter la recherche ?</string>
+    <string name="error_profile_not_defined_title">Profil non défini</string>
+    <string name="error_profile_not_defined_message">Vous devez d\'abord définir votre profil.</string>
+
+    <!-- History count (used dynamically) -->
+    <string name="txt_search_count">%1$d recherches effectuées</string>
+
+    <!-- ProfilActivity -->
+    <string name="profil_label_pseudo">Pseudo : </string>
+    <string name="profil_label_gender">Genre : </string>
+    <string name="profil_label_birthday">Date de naissance : </string>
+    <string name="profil_label_age">Âge : </string>
+    <string name="profil_label_country">Pays : </string>
+    <string name="profil_label_city">Ville : </string>
+    <string name="profil_label_description">Description : </string>
+    <string name="toast_error_missing_user_id">Erreur: identifiant utilisateur manquant</string>
+    <string name="toast_error_reading_data">Erreur lors de la lecture des données</string>
+    <string name="toast_error_server_unreachable">Impossible de contacter le serveur</string>
+
+    <!-- DefProfil questionnaire -->
+    <string name="dialog_skip_questionnaire_title">Passer ?</string>
+    <string name="ignore">Ignorer pour l\'instant</string>
+    <string name="dialog_skip_questionnaire_message">Voulez-vous vraiment ignorer cette étape ? Votre profil sera moins précis.</string>
+    <string name="dialog_quit_questionnaire_title">Quitter ?</string>
+    <string name="dialog_quit_questionnaire_message">Voulez-vous interrompre le questionnaire ?</string>
+    <string name="loading_questionnaire">Chargement des questions…</string>
+    <string name="flash_questionnaire_done_title">Terminé</string>
+    <string name="flash_questionnaire_done_message">Votre profil a été mis à jour !</string>
+    <string name="error_load_questions_title">Erreur</string>
+    <string name="error_load_questions_message">Impossible de charger les questions.</string>
+    <string name="error_no_questions_received">Aucune question reçue du serveur.</string>
+    <string name="error_user_not_found_title">Erreur</string>
+    <string name="error_user_not_found_message">Utilisateur introuvable.</string>
+
+    <!-- Notification adapter -->
+    <string name="notif_new_message">Nouveau message</string>
+    <string name="notif_tap_messages">Appuyez pour voir vos messages</string>
+    <string name="notif_new_contact_request">Nouvelle demande de contact</string>
+    <string name="notif_tap_contact">Appuyez pour voir la demande</string>
+    <string name="notif_just_now">À l\'instant</string>
+    <string name="notif_minutes_ago">Il y a %1$d min</string>
+    <string name="notif_hours_ago">Il y a %1$d h</string>
+    <string name="notif_days_ago">Il y a %1$d j</string>
+
+    <string name="section_theme">Apparence</string>
+    <string name="btn_theme_light">☀️  Clair</string>
+    <string name="btn_theme_dark">🌙  Sombre</string>
+
+    <!-- Noms des mois (utilisés dans le sélecteur de date de naissance) -->
+    <string-array name="months">
+        <item>Janvier</item>
+        <item>Février</item>
+        <item>Mars</item>
+        <item>Avril</item>
+        <item>Mai</item>
+        <item>Juin</item>
+        <item>Juillet</item>
+        <item>Août</item>
+        <item>Septembre</item>
+        <item>Octobre</item>
+        <item>Novembre</item>
+        <item>Décembre</item>
+    </string-array>
+
+    <!-- Messages prédéfinis de demande de contact (utilisés dans MatchAdapter) -->
+    <string-array name="preset_contact_messages">
+        <item>Bonjour ! Votre profil m\'a vraiment intéressé(e), j\'aimerais faire votre connaissance.</item>
+        <item>Salut ! Je pense qu\'on a beaucoup en commun, ça vous dirait qu\'on discute ?</item>
+        <item>Bonjour, votre profil est très attirant. J\'aimerais vous connaître mieux !</item>
+        <item>Coucou ! Vos centres d\'intérêt me correspondent bien. On fait connaissance ?</item>
+        <item>Salut ! Une belle compatibilité mérite qu\'on se parle, non ?</item>
+        <item>Bonjour, je serais ravi(e) d\'apprendre à vous connaître davantage.</item>
+        <item>Coucou, votre profil sort du lot. J\'aimerais qu\'on discute !</item>
+        <item>Bonjour ! Qu\'est-ce que vous diriez d\'une belle conversation ?</item>
+        <item>Salut ! Je me lance… votre profil me donne envie de vous connaître !</item>
+        <item>Bonjour, on dirait qu\'on a de belles choses en commun. On se parle ?</item>
+        <item>Coucou ! Mon instinct me dit qu\'on s\'entendrait bien. À bientôt ?</item>
+        <item>Bonjour ! Je cherche quelqu\'un de sincère, et votre profil m\'a convaincu(e).</item>
+        <item>Salut ! La compatibilité c\'est bien, mais la vraie rencontre c\'est mieux. On essaie ?</item>
+        <item>Bonjour, j\'ai lu votre profil avec attention et j\'aimerais vraiment qu\'on échange.</item>
+        <item>Salut ! Votre profil m\'a tout de suite séduit(e). Et si on apprenait à se connaître ?</item>
+    </string-array>
+
+</resources>

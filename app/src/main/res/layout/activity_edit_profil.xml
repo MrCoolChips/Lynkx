@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:fitsSystemWindows="true"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="10dp">
+
+        <ImageButton
+            android:id="@+id/btn_back"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_row_back"
+            android:contentDescription="@string/previous"
+            app:tint="@color/icon_ui" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginEnd="35dp">
+
+            <ImageView
+                android:id="@+id/logoHeader"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:src="@drawable/logo"
+                android:layout_marginEnd="10dp"
+                android:contentDescription="@string/logo" />
+
+            <TextView
+                android:id="@+id/tvTitreHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/edit_information"
+                android:textColor="@color/text_primary_ui"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/divider_ui" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <!-- Zone Photo Moderne -->
+            <FrameLayout
+                android:id="@+id/containerPhoto"
+                android:layout_width="140dp"
+                android:layout_height="140dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="32dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="?attr/selectableItemBackgroundBorderless">
+
+                <!-- Bordure du cercle -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/circle_background_stroke" />
+
+                <!-- Image de profil / Placeholder -->
+                <ImageView
+                    android:id="@+id/imgPhoto"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_margin="4dp"
+                    android:background="@drawable/circle_background"
+                    android:clipToOutline="true"
+                    android:contentDescription="@string/profile_picture"
+                    android:padding="25dp"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/ic_user"
+                    app:tint="#E9E7E7" />
+
+                <!-- Badge Crayon moderne en bas à droite -->
+                <LinearLayout
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_gravity="bottom|end"
+                    android:layout_margin="2dp"
+                    android:background="@drawable/gradient_button_round"
+                    android:gravity="center"
+                    android:elevation="6dp">
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:contentDescription="@string/cd_change_photo"
+                        android:src="@drawable/ic_edit_pencil"
+                        app:tint="#F4F4F4" />
+                </LinearLayout>
+            </FrameLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/label_pseudo"
+                android:textColor="@color/brand_purple"
+                android:textStyle="bold"
+                android:textSize="15sp" />
+
+            <EditText
+                android:id="@+id/etEditPseudo"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:hint="@string/hint_pseudo"
+                android:background="@android:drawable/editbox_background"
+                android:padding="12dp"
+                android:maxLength="10"
+                android:layout_marginBottom="10dp"
+                android:inputType="textPersonName"
+                android:textColor="@color/text_primary" />
+
+            <!-- Gender -->
+            <TextView
+                android:id="@+id/lblGender"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="@string/label_gender"
+                android:textSize="15sp"
+                android:textColor="@color/brand_purple"
+                android:textStyle="bold" />
+
+            <RadioGroup
+                android:id="@+id/rgGender"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp">
+
+                <RadioButton
+                    android:id="@+id/rbFemme"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:text="@string/gender_female"
+                    android:padding="12dp" />
+
+                <RadioButton
+                    android:id="@+id/rbHomme"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:text="@string/gender_male"
+                    android:padding="12dp" />
+
+                <RadioButton
+                    android:id="@+id/rbAutre"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:text="@string/gender_other"
+                    android:padding="12dp"
+                    android:layout_marginBottom="12sp"/>
+            </RadioGroup>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/label_description"
+                android:textColor="@color/brand_purple"
+                android:textStyle="bold"
+                android:textSize="15sp" />
+
+            <EditText
+                android:id="@+id/etEditDesc"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:background="@android:drawable/editbox_background"
+                android:hint="@string/hint_description"
+                android:padding="12dp"
+                android:maxLength="200"
+                android:gravity="top"
+                android:inputType="textMultiLine"
+                android:layout_marginBottom="30dp"
+                android:textColor="@color/text_primary" />
+
+            <Button
+                android:id="@+id/btnSaveProfil"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="@string/btn_save_changes"
+                android:textSize="15sp"
+                android:textColor="@color/white"
+                android:background="@drawable/gradient_button_round"
+                app:backgroundTint="@null"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
